@@ -1,0 +1,12 @@
+backend/venv/
+backend/__pycache__/
+backend/*.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+.env
+node_modules/
+.next/
+dist/
+build/
+*.sqlite
+*.sqlite3
